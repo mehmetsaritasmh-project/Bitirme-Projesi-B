@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Sleepless</string>
+    <string name="welcome_msg">Hoş Geldin, Sürücü!</string>
+    <string name="stats_msg">Toplam Güvenli Sürüş: 12 Saat\nSon Uyarı: 3 gün önce</string>
+    <string name="start_drive">SÜRÜŞÜ BAŞLAT</string>
+</resources>

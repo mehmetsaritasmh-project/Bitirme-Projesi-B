@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- %85 opaklıkta derin gece siyahı / koyu füme (Sönük ve asil arka plan) -->
+    <solid android:color="#D9111827" />
+
+    <!-- Kenarlarda çok hafif, sönük bir kırmızı/kızıl neon ışıması -->
+    <stroke
+        android:width="1dp"
+        android:color="#4DFF5A5A" />
+
+    <!-- Oval köşeler -->
+    <corners android:radius="20dp" />
+</shape>

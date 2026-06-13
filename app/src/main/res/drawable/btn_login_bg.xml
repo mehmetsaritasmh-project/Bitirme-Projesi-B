@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <corners android:radius="30dp" />
+
+    <!-- Çizgiyi hem kalınlaştırdık (2dp) hem de daha parlak bir mor/mavi tonuna çektik -->
+    <stroke
+        android:width="2dp"
+        android:color="#8A92B2" />
+
+    <!-- İçi tamamen şeffaf, sadece çerçeve vurgusu -->
+    <solid android:color="@android:color/transparent" />
+</shape>

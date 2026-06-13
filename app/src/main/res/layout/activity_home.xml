@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/takip">
+
+    <!-- TAM ORTALANMIŞ VE EKRANIN %72'SİNİ KAPLAYAN DIŞ CAM PANEL -->
+    <LinearLayout
+        android:id="@+id/mainCard"
+        android:layout_width="340dp"
+        android:layout_height="0dp"
+        android:background="@drawable/glass_card_bg"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:elevation="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.72"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.5"> <!-- 0.5 değeri dikeyde de tam milimetrik ortalar -->
+
+        <!-- Üst Başlık Grubu -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hoş Geldin, Sürücü"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Sistem Analiz Paneli"
+            android:textColor="#94A3B8"
+            android:textSize="13sp" />
+
+        <!-- İnce Estetik Çizgi -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp"
+            android:background="#26FFFFFF" />
+
+        <!-- Veri Başlığı -->
+        <TextView
+            android:id="@+id/tvStatsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TELEMETRİ VE LOG RAPORLARI"
+            android:textColor="#64748B"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.07"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- OBSİDYEN LOG TERMİNALİ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/inner_box_bg"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvStats"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="[SİSTEM]: Veriler güvenli kanaldan çekiliyor..."
+                android:textColor="#FF6B6B"
+                android:textSize="15sp"
+                android:fontFamily="monospace"
+                android:lineSpacingExtra="8dp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Sürüşü Başlat Butonu -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnStartDrive"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/btn_register_bg"
+            android:text="SÜRÜŞÜ BAŞLAT"
+            android:textColor="#121B2D"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:elevation="3dp" />
+
+        <!-- Akademik İmza -->
+        <TextView
+            android:id="@+id/tvDeveloperHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:text="Mehmet Sarıtaş"
+            android:textColor="#475569"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
